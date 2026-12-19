@@ -10,7 +10,7 @@
 ## About
 **RD-Gen** (random DAG generator considering multi-rate applications for reproducible scheduling evaluation) is a tool for researchers targeting DAGs.
 
-Releases v2.0.0 and later (currently [v2.0.2](https://github.com/azu-lab/RD-Gen/releases/tag/v2.0.2)) are **RD-Gen+**, which extends RD-Gen with conditional (cDAG) and probabilistic (pDAG) branching DAGs through the `Branching` block described in [RD-Gen+ (branching augmentation)](#rd-gen-branching-augmentation). The RD-Gen of ISORC 2023 remains available as release [v1.0.0](https://github.com/azu-lab/RD-Gen/releases/tag/v1.0.0).
+Releases v2.0.0 and later (currently [v2.0.2](https://github.com/azu-lab/RD-Gen/releases/tag/v2.0.2)) are **RD-Gen+**, which extends RD-Gen with conditional (cDAG) and probabilistic (pDAG) branching DAGs through the `Branching` block described in [RD-Gen+ (branching augmentation)](#rd-gen-branching-augmentation). RD-Gen+ is described in the IEEE Access article listed under [Documents](#documents). The RD-Gen of ISORC 2023 remains available as release [v1.0.0](https://github.com/azu-lab/RD-Gen/releases/tag/v1.0.0).
 RD-Gen makes the following contributions:
 - RD-Gen **extends existing random DAG construction methods**, Fan-in/Fan-out [1] and G(n, p) [2] methods, to meet researchers’ requirements.
 - RD-Gen proposes a new **Chain-based method** to flexibly construct state-of-the-art chain-based multi-rate DAGs.
@@ -66,7 +66,23 @@ The emitted number of nodes grows with augmentation: `Number of nodes` is the ho
 ## Documents
 - [wiki](https://github.com/azu-lab/RD-Gen/wiki)
 - [API list (for developer)](https://azu-lab.github.io/RD-Gen/)
-- The article describing RD-Gen+ (releases v2.0.0 and later) will be listed here when it is published.
+- RD-Gen+ (releases v2.0.0 and later) is presented in the following article:
+  - A. Yano and T. Azumi, "RD-Gen+: A Random DAG Generator Unifying Multi-rate, Conditional, and Probabilistic DAGs for Reproducible Scheduling Evaluation", IEEE Access, 2026, doi: [10.1109/ACCESS.2026.3759047](https://doi.org/10.1109/ACCESS.2026.3759047)
+
+    <details>
+    <summary>BibTeX</summary>
+
+    ```bibtex
+    @article{RD-Gen-plus,
+      title={{RD-Gen+}: A Random {DAG} Generator Unifying Multi-rate, Conditional, and Probabilistic {DAGs} for Reproducible Scheduling Evaluation},
+      author={Yano, Atsushi and Azumi, Takuya},
+      journal={IEEE Access},
+      year={2026},
+      doi={10.1109/ACCESS.2026.3759047}
+    }
+    ```
+
+    </details>
 - RD-Gen (release v1.0.0) is presented in the following paper:
   - A. Yano and T. Azumi, "RD-Gen: Random DAG Generator Considering Multi-rate Applications for Reproducible Scheduling Evaluation", the 26th IEEE International Symposium on Real-Time Distributed Computing (ISORC), 2023
   
